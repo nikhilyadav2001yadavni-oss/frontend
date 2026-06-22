@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+#time-line span{
+    height: 40px;
+    width: 40px;
+}
+#time-line svg{
+    height: 20px;
+    width: 20px;
+}
